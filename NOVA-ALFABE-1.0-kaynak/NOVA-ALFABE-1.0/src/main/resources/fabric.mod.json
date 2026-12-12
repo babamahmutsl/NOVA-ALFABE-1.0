@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "nova_alfabe",
+  "version": "${version}",
+  "name": "NOVA ALFABE",
+  "description": "29 harfli Türkçe blok hayatta kalma modu.",
+  "authors": ["NOVA"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.nova.alfabe.NovaAlfabeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
