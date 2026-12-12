@@ -9,6 +9,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
 
@@ -21,6 +22,11 @@ jobs:
         with:
           gradle-version: '9.2.1'
 
+      - name: Prepare source files
+        run: |
+          mkdir -p src
+          cp -r NOVA-ALFABE-1.0-kaynak/NOVA-ALFABE-1.0/src/* src/
+
       - name: Build mod
         run: gradle build
 
@@ -29,3 +35,4 @@ jobs:
         with:
           name: NOVA-ALFABE-1.0
           path: build/libs/*.jar
+          if-no-files-found: error
